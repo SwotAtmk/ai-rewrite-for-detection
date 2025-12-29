@@ -1,23 +1,16 @@
 ---
-# 详细文档见https://modelscope.cn/docs/%E5%88%9B%E7%A9%BA%E9%97%B4%E5%8D%A1%E7%89%87
-domain: #领域：cv/nlp/audio/multi-modal/AutoML
-- nlp
-tags: #自定义标签
--
-datasets: #关联数据集
-  evaluation:
-  #- iic/ICDAR13_HCTR_Dataset
-  test:
-  #- iic/MTWI
-  train:
-  #- iic/SIBR
-models: #关联模型
-#- iic/ofa_ocr-recognition_general_base_zh
-
-## 启动文件(若SDK为Gradio/Streamlit，默认为app.py, 若为Static HTML, 默认为index.html)
+datasets:
+  evaluation: null
+  test: null
+  train: null
 deployspec:
   entry_file: app.py
-license: MIT License
+domain:
+- nlp
+license: Apache License 2.0
+models: null
+tags:
+- null
 ---
 #### Clone with HTTP
 ```bash
@@ -67,3 +60,4 @@ TX朱雀拟人化AI改写助手是一款专业的AI文本改写工具，专注�
 - 📚 **专业培训**：提供运营课程培训，教你如何推广
 - 🚀 **成功案例**：众多代理商轻松月入过万，实现财富自由
 - 🔑 **低门槛入驻**：注册即可开始，无需经验
+
