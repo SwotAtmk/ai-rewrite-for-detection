@@ -127,7 +127,7 @@ baidu_tj = '''<script>
 </script>
 '''
 
-with gr.Blocks(title="腾讯朱雀拟人化AI改写助手 · 零AI味过朱雀检测", theme=gr.themes.Soft(primary_hue="violet", secondary_hue="indigo"),
+with gr.Blocks(title="零AI味过腾讯朱雀检测 · 拟人化AI改写助手", theme=gr.themes.Soft(primary_hue="violet", secondary_hue="indigo"),
                head=baidu_tj) as demo:
     gr.HTML(r"""
     <div style="text-align: center; margin-bottom: 20px; padding-top: 20px;">
@@ -177,7 +177,7 @@ with gr.Blocks(title="腾讯朱雀拟人化AI改写助手 · 零AI味过朱雀�
             })();
         </script>
         <h1 class="theme-title">
-            腾讯朱雀拟人化AI改写助手 · 零AI味过朱雀检测
+            零AI味过腾讯朱雀检测 · 拟人化AI改写助手
         </h1>
         <div style="color: #a7a7a7;line-height:50px;font-size: 16px; font-weight: bold; margin-bottom: 20px; text-align: center;">✨ 网文/公众号/小红书等防限流，流量激增无上限</div>
     </div>
