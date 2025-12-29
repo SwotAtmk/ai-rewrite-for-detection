@@ -127,7 +127,7 @@ baidu_tj = '''<script>
 </script>
 '''
 
-with gr.Blocks(title="TX朱雀拟人化AI改写助手 · 零AI味过朱雀检测", theme=gr.themes.Soft(primary_hue="violet", secondary_hue="indigo"),
+with gr.Blocks(title="腾讯朱雀拟人化AI改写助手 · 零AI味过朱雀检测", theme=gr.themes.Soft(primary_hue="violet", secondary_hue="indigo"),
                head=baidu_tj) as demo:
     gr.HTML(r"""
     <div style="text-align: center; margin-bottom: 20px; padding-top: 20px;">
@@ -177,7 +177,7 @@ with gr.Blocks(title="TX朱雀拟人化AI改写助手 · 零AI味过朱雀检测
             })();
         </script>
         <h1 class="theme-title">
-            TX朱雀拟人化AI改写助手 · 零AI味过朱雀检测
+            腾讯朱雀拟人化AI改写助手 · 零AI味过朱雀检测
         </h1>
         <div style="color: #a7a7a7;line-height:50px;font-size: 16px; font-weight: bold; margin-bottom: 20px; text-align: center;">✨ 网文/公众号/小红书等防限流，流量激增无上限</div>
     </div>
@@ -247,10 +247,8 @@ with gr.Blocks(title="TX朱雀拟人化AI改写助手 · 零AI味过朱雀检测
 - 💎 **丰富项目**：平台提供多种赚钱项目，轻松淘出第一桶金
 
 🎁 **平台优势：**
-- 💎 **丰富项目**：提供丰富的风口项目
 - 🤝 **双端服务**：代理商推广赚钱，供应商拓展客源
 - 📚 **专业培训**：提供运营课程培训，教你如何推广
-- 🚀 **成功案例**：众多代理商轻松月入过万，实现财富自由
 - 🔑 **低门槛入驻**：注册即可开始，无需经验
 """)
 
