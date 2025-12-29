@@ -196,7 +196,7 @@ with gr.Blocks(title="零AI味过腾讯朱雀检测 · 拟人化AI改写助手",
             - 自动按段落保留原有结构
             - 一键复制改写结果
             - 改写结果差异内容高亮显示
-            - 使用改写结果反复多次降AI效果更佳
+            - 多次反复改写效果更佳
             - 文本内容越长效果越好
             """)
         with gr.Column():
@@ -229,6 +229,9 @@ with gr.Blocks(title="零AI味过腾讯朱雀检测 · 拟人化AI改写助手",
         concurrency_limit=1
     )
 
+    gr.Markdown("---")
+    gr.Markdown("## 🎯 改写效果实例")
+    gr.Image(value="effect_comparison.jpg", label="改写前后效果对比示例", show_download_button=False, container=True, height=400, width=800, elem_id="effect_image")
     gr.Markdown("---")
     gr.Markdown("""## 开发者信息
 
