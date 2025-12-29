@@ -39,13 +39,13 @@ tags:
 
 #### 开发者
 
-由[淘项有术](https://admins.taoxiangyoushu.com/#/register?code=ddfqHaN)提供技术支持
+由[淘项有术](https://admins.taoxiangyoushu.com/#/reg_jh?code=ddfqHaN)提供技术支持
 
 淘项有术是一个专注于风口好项目的创业与兼职平台，致力于帮助代理商和供应商实现价值共赢。平台汇聚了多种优质项目，为用户提供从项目选择到推广运营的全流程支持。无论你是想创业的大学生、寻找副业的宝妈，还是需要拓展客源的供应商，都能在淘项有术找到适合自己的风口项目，轻松淘出第一桶金。
 
-📌 **了解更多优质项目，请访问：** [淘项有术](https://admins.taoxiangyoushu.com/#/register?code=ddfqHaN)
+📌 **了解更多优质项目，请访问：** [淘项有术](https://admins.taoxiangyoushu.com/#/reg_jh?code=ddfqHaN)
 
-🔗 **立即注册开启创业之旅：** [https://admins.taoxiangyoushu.com](https://admins.taoxiangyoushu.com/#/register?code=ddfqHaN)
+🔗 **立即注册开启创业之旅：** [https://admins.taoxiangyoushu.com](https://admins.taoxiangyoushu.com/#/reg_jh?code=ddfqHaN)
 
 🎁 **平台福利：**
 - 💰 **免费试用**：注册即可免费体验丰富的AI工具功能
