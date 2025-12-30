@@ -9,7 +9,7 @@ from tools import curl, getSign
 
 class LLmModelBase:
     def __init__(self):
-        self.url = 'http://api.openai.dashixiezuo.com'
+        self.url = os.getenv('BASE_URL')
         self.headers = {"content-type": "application/json"}
 
     def SignFunction(self, data_dict):
