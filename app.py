@@ -5,6 +5,7 @@ import asyncio
 from loguru import logger
 from difflib import Differ
 import jieba
+from pygments.lexers.sql import language_re
 
 from LLmGenerateFunction.generate_function import LLmAsyncGeneration
 from tools import is_chinese, check_api
@@ -30,11 +31,8 @@ def rewrite_and_validate(rewrite_text):
     if len(rewrite_text) > 2000:
         return "错误：输入文本超过2000字限制，请缩短后重试。", []
 
-    if is_chinese(rewrite_text):
-        seg = pysbd.Segmenter(language="zh", clean=False)
-    else:
-        seg = pysbd.Segmenter(language="en", clean=False)
-
+    sbd_language = 'zh' if is_chinese(rewrite_text) else 'en'
+    seg = pysbd.Segmenter(language=sbd_language, clean=False)
     paragraphs = rewrite_text.split('\n')
     rewritten_paragraphs = []
 
