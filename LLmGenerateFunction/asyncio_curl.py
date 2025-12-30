@@ -4,7 +4,7 @@ import asyncio
 
 
 class CurlAsyncFunction:
-    def __init__(self, input_url, input_data, model_type=None):
+    def __init__(self, input_url, input_data):
         self.input_url = input_url
         self.input_data = input_data
         self.headers = {

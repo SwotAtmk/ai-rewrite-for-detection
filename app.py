@@ -5,7 +5,6 @@ import asyncio
 from loguru import logger
 from difflib import Differ
 import jieba
-from pygments.lexers.sql import language_re
 
 from LLmGenerateFunction.generate_function import LLmAsyncGeneration
 from tools import is_chinese, check_api
