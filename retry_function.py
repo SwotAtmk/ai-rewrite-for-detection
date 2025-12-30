@@ -37,14 +37,3 @@ class RetryAgain:
                 elif count_num == retry_num:
                     assert False, '超出重试次数'
                 time.sleep(1)
-
-
-if __name__ == '__main__':
-    def test(x):
-        return 1
-
-
-    a = 1
-
-    res = RetryAgain(test(a), 'dict').retry(retry_num=3)
-    print(res)

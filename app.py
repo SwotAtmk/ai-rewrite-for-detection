@@ -257,7 +257,5 @@ with gr.Blocks(title="零AI味过腾讯朱雀检测 · 拟人化AI改写助手",
 """)
 
 demo.launch(
-    # server_port=7860,
-    # server_name="0.0.0.0",
     favicon_path=os.path.join(root_dir, "logo.ico"),
 )

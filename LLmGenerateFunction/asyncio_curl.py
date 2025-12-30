@@ -1,8 +1,6 @@
 import json
 import aiohttp
 import asyncio
-import time
-from loguru import logger
 
 
 class CurlAsyncFunction:

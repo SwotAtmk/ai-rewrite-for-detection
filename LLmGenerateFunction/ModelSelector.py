@@ -1,4 +1,6 @@
 # -*- coding:utf-8 -*-
+import asyncio
+
 from LLmGenerateFunction.generate_function import *
 from loguru import logger
 
