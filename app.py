@@ -88,10 +88,7 @@ def rewrite_and_validate(rewrite_text):
                 try:
                     if not text:
                         continue
-                    if is_chinese(text):
-                        check_model = "zhuque_model"
-                    else:
-                        check_model = "weipu_en_model"
+                    check_model = "zhuque_model" if is_chinese(text) else "weipu_en_model"
                     rdata = check_api(text,check_model)
                     if 'results' in rdata and len(rdata['results']) > 0:
                         result_item = rdata['results'][0]
