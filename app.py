@@ -185,8 +185,7 @@ with gr.Blocks(title="零AI味过腾讯朱雀检测 · 拟人化AI改写助手",
 
     with gr.Row():
         with gr.Column():
-            input_text = gr.Textbox(label="仅支持中英文文本改写", lines=10, placeholder="请输入需要改写的文本...",
-                                    max_length=2000, elem_id="input_text")
+            input_text = gr.Textbox(label="仅支持中英文文本改写", lines=10, placeholder="请输入需要改写的文本...", max_length=2000, elem_id="input_text")
             submit_btn = gr.Button("开始改写", variant="primary", elem_id="submit")
             gr.Markdown("### 使用说明")
             gr.Markdown("""
