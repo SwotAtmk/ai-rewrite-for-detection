@@ -11,10 +11,6 @@ class SelectModelBase:
     def __init__(self, prompt_text, model_type):
         self.prompt_text = prompt_text
         self.model_type = model_type
-        """
-        model_type : 'gpt3.5', 'gpt3.5-16k', 'gpt4', 'GLM-3-Turbo', 'GLM-4', 'qwen-max','qwen-plus',
-        'abab6-chat','abab5.5-chat', 'Doubao-pro-128k', 'Doubao-pro-32k', 'baidu'
-        """
 
     async def async_model_generation_type(self, prompt_text, additional_type, index=0):
         self.prompt_text = prompt_text
