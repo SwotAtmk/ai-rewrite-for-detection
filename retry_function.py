@@ -25,9 +25,7 @@ class RetryAgain:
         else:
             retry_num = 15
         count_num = 0
-        if isinstance(self.stop_sign, bool):
-            result_content = self.function_body
-        elif self.stop_sign == 'dict':
+        if self.stop_sign == 'dict':
             result_content = self.function_body
             while True:
                 logger.debug(f'代码重试次数: {count_num}')
